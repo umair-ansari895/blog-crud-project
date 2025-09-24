@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Blog</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+    <h1>Your Blog</h1>
+    <div class="counter">Total Blogs: <span id="blogCount">0</span></div>
+  </header>
+
+  <div class="form-container">
+    <input type="text" id="imageUrl" placeholder="Image URL">
+    <input type="text" id="title" placeholder="Title">
+    <textarea id="description" rows="3" placeholder="Blog Description"></textarea>
+    <button onclick="addBlog()">Add Blog</button>
+  </div>
+
+  <div class="blog-container" id="blogContainer"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    
+    <script src="script.js"></script>
+</body>
+</html>
